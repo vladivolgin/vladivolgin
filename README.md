@@ -1,19 +1,22 @@
 # Vlad Ivolgin
 
-**Backend developer.** Python · Go · PostgreSQL
+**Backend developer** — Python · Go · PostgreSQL
 
-Бэкенд. Два года в платёжных микросервисах на Java/Spring.
-Пишу на Python и Go, интересуюсь распределёнными системами
-и тем, как они ломаются.
+Работаю с платёжными микросервисами на Java/Spring Boot: API-шлюз, интеграция с СБП,
+CRUD-сервисы, PostgreSQL и миграции, интеграционные тесты на Testcontainers.
+
+Пет-проекты пишу на Python (FastAPI) и Go — интересно, как одни и те же задачи
+решаются разными инструментами.
 
 ---
 
-### Чем занимаюсь
+### Стек
 
-- **REST API** — FastAPI, Pydantic, SQLAlchemy, Alembic
-- **Go** — сервисы и CLI: горутины, `context`, стандартный `net/http`
-- **Данные** — PostgreSQL, миграции, индексы, планы запросов
-- **Инфраструктура** — Docker, CI, тесты как часть определения «готово»
+- **Языки** — Python, Go, Java
+- **Бэкенд** — FastAPI, Spring Boot, REST
+- **Данные** — PostgreSQL, миграции, NoSQL
+- **Тесты** — pytest, JUnit, Testcontainers
+- **Инфраструктура** — Docker, Git, CI
 
 ---
 
@@ -21,18 +24,20 @@
 
 | Проект | О чём | Стек |
 |---|---|---|
-| [Logistic-API](https://github.com/vladivolgin/Logistic-API) | Расчёт доступных дат и слотов доставки. Календарная логика: выходные, отсечки, переходы через месяц | Python, FastAPI |
+| [Logistic-API](https://github.com/vladivolgin/Logistic-API) | Расчёт доступных дат и слотов доставки: выходные, отсечки, переходы через месяц | Python, FastAPI |
 | [financial-expert-system](https://github.com/vladivolgin/financial-expert-system) | Rule-based экспертная система оценки финансового здоровья, прямой вывод | Go |
-| [bimeet](https://github.com/vladivolgin/bimeet) | Сервис для встреч | Go |
+| [bimeet](https://github.com/vladivolgin/bimeet) | Сервис для организации встреч | Go |
 | [Manga-frontline-Api](https://github.com/vladivolgin/Manga-frontline-Api) | API каталога манги | Python |
 | [office_library](https://github.com/vladivolgin/office_library) | Учёт книг в офисной библиотеке | Java |
 
 ---
 
-### Сейчас
+### Образование
 
-Углубляю Go и асинхронный Python. Читаю чужой код чаще, чем пишу свой —
-выяснилось, что так учишься быстрее.
+**B.Sc. Software Engineering** (in progress), Berlin
+
+Алгоритмы и структуры данных · Реляционные и NoSQL базы · Сетевое программирование ·
+Облачные вычисления · Кибербезопасность · Автоматизированное тестирование · Clean Code
 
 ---
 
